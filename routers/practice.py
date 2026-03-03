@@ -1,8 +1,10 @@
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models import PracticeQuestion
-from app.schemas import PracticeQuestionResponse
+import sys
+sys.path.append('..')
+from database import get_db
+from models import PracticeQuestion
+from schemas import PracticeQuestionResponse
 from typing import List, Optional
 
 router = APIRouter(prefix="/practice", tags=["Practice"])

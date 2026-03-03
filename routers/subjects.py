@@ -1,8 +1,10 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models import Subject, Topic
-from app.schemas import SubjectResponse, TopicResponse
+import sys
+sys.path.append('..')
+from database import get_db
+from models import Subject, Topic
+from schemas import SubjectResponse, TopicResponse
 from typing import List
 
 router = APIRouter(prefix="/subjects", tags=["Subjects"])

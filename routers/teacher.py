@@ -1,8 +1,10 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models import QuizQuestion, Video, PracticeQuestion, User
-from app.schemas import (
+import sys
+sys.path.append('..')
+from database import get_db
+from models import QuizQuestion, Video, PracticeQuestion, User
+from schemas import (
     QuizQuestionCreate, VideoCreate, PracticeQuestionCreate,
     UserResponse
 )

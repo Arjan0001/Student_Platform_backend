@@ -5,8 +5,8 @@ load_dotenv()
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.database import engine, Base
-from app.routers import auth, subjects, quiz, videos, practice, teacher
+from database import engine, Base
+from routers import auth, subjects, quiz, videos, practice, teacher
 
 # Create database tables
 Base.metadata.create_all(bind=engine)

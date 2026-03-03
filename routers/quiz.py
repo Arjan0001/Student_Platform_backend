@@ -1,8 +1,10 @@
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models import QuizQuestion
-from app.schemas import QuizQuestionResponse, QuizSubmitRequest, QuizSubmitResponse
+import sys
+sys.path.append('..')
+from database import get_db
+from models import QuizQuestion
+from schemas import QuizQuestionResponse, QuizSubmitRequest, QuizSubmitResponse
 from typing import List, Optional
 
 router = APIRouter(prefix="/quiz", tags=["Quiz"])

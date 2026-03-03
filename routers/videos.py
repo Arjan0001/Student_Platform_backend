@@ -1,8 +1,10 @@
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models import Video
-from app.schemas import VideoResponse
+import sys
+sys.path.append('..')
+from database import get_db
+from models import Video
+from schemas import VideoResponse
 from typing import List, Optional
 
 router = APIRouter(prefix="/videos", tags=["Videos"])
